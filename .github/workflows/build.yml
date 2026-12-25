@@ -37,7 +37,7 @@ jobs:
 
       - name: Extract game project
         run: |
-          unzip MrAahh_Cloud_Build_Paket.zip -d source
+          unzip MrAahh_Cloud_Build_Paket_v2.zip -d source
 
       - name: Fix Java and Kotlin versions
         run: |
