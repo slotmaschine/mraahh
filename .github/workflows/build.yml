@@ -37,7 +37,7 @@ jobs:
 
       - name: Extract game project
         run: |
-          unzip MrAahh_Cloud_Build_Paket_v7.zip -d source
+          unzip MrAahh_Cloud_Build_Paket_v9.zip -d source
 
       - name: Fix Java and Kotlin versions
         run: |
@@ -78,6 +78,6 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: MrAahh-APK
+          name: MrAahh!-APK
           path: source/MrAahhAndroid/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 14
